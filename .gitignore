@@ -1,0 +1,22 @@
+# R data and history
+*.RData
+*.rda
+*.Rhistory
+*.Rapp.history
+*.Ruserdata
+
+# Plots and output files
+*.png
+*.pdf
+*.csv
+
+# RStudio project files
+.Rproj.user/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary or cache directories
+.Rcache/
+.Rplots.pdf
